@@ -1,0 +1,17 @@
+data/
+*.h5
+*.keras
+*.hdf5
+*.ckpt
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+.venv/
